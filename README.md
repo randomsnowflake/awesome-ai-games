@@ -20,6 +20,7 @@ Updated 2026-11-25. Newest first in every section. A game is listed only if it i
 
 | Game | What it is | Maker | Model | Play |
 |---|---|---|---|---|
+| [Bonn Drive](https://www.bonndrive.de/) | Drive, explore and take on jobs in an open-world Bonn styled after 1986 and built from real map data. | Johannes Leimbach | Claude Code, Astra | [Play](https://game.bonndrive.de/) |
 | [Little City](https://vibegamer.io/game/little-city?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Stack four blocks by the sea to light up your island | [Derek Yao](https://x.com/sprezzyyy) | Claude Fable 5.2 | [Play](https://littlecity.io/) |
 | [Brushwild](https://vibegamer.io/game/brushwild?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Step out of Hearthmere into a world drawn in coloured pencil | [Kevin Ngo](https://x.com/kevin_t_ngo) | Claude Fable 5.2 | [Play](https://kevintngo.github.io/procedural-rpg/) |
 | [NORAE SPY (노래 스파이)](https://vibegamer.io/game/norae-spy?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Climb Norae Tower from its underground garage to the rooftop helicopter. | Jeongyeon Entertainment Co., Ltd. (주식회사 정연엔터테인먼트) | Claude | [Play](https://claude.ai/artifact/MpNqnrBz9eBHo6dkcje4EA) |
